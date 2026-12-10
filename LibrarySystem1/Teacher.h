@@ -1,3 +1,7 @@
+// ============================================================
+// Teacher.h —— 教师用户，继承自 User
+// 教师的借期在资源基准上再加 30 天。
+// ============================================================
 #pragma once
 
 #include "User.h"
@@ -10,4 +14,5 @@ public:
         int maxBorrowCount);
 
     std::string getRole() const override;
+    int getLoanPeriodBonus() const override;
 };
